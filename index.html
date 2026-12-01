@@ -3,22 +3,247 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Didático: Landing Page Mobilidade com SEO e LGPD</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #f4f6f9;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        h1 { font-size: 1.9rem; margin-bottom: 10px; color: #0066cc; }
+        h2 { font-size: 1.4rem; margin-top: 35px; margin-bottom: 15px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+        h3 { font-size: 1.1rem; margin-top: 20px; margin-bottom: 8px; color: #333; }
+        p, li { margin-bottom: 10px; }
+        ul, ol { padding-left: 25px; }
+        code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; color: #c7254e; }
+        pre {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            white-space: pre;
+            tab-size: 4;
+        }
+        .box { background: #e8f4fd; border-left: 4px solid #0066cc; padding: 15px 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+        .box-warn { background: #fff3e0; border-left-color: #e67e22; }
+        .box-success { background: #e8f8e8; border-left-color: #27ae60; }
+        .step { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; }
+        .step-number { display: inline-block; background: #0066cc; color: #fff; width: 28px; height: 28px; text-align: center; line-height: 28px; border-radius: 50%; font-weight: bold; margin-right: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; }
+        th { background: #f0f4f8; font-weight: 600; }
+        a { color: #0066cc; }
+        .footer-note { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 0.85rem; color: #777; }
+        .btn-copy, .btn-download-sm { padding: 8px 16px; border: none; border-radius: 5px; font-size: 0.85rem; font-weight: bold; cursor: pointer; transition: background 0.2s; }
+        .btn-copy { background: #0066cc; color: #fff; }
+        .btn-copy:hover { background: #004999; }
+        .btn-copy.copiado { background: #27ae60; }
+        .btn-download-sm { background: #e67e22; color: #fff; }
+        .btn-download-sm:hover { background: #ca6f1e; }
+        .btn-server { display: inline-block; padding: 12px 22px; background: #8e44ad; color: #fff; border-radius: 6px; text-align: center; font-weight: bold; text-decoration: none; transition: opacity 0.2s; }
+        .btn-server:hover { opacity: 0.9; }
+        .code-actions { display: flex; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+        .code-block { max-height: 420px; overflow: auto; font-size: 0.82rem; font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+        .cta-report { display: inline-block; padding: 12px 24px; background: #27ae60; color: #fff; text-decoration: none; font-weight: bold; border-radius: 6px; transition: background 0.3s; margin-top: 10px; }
+        .cta-report:hover { background: #1e8449; }
+        @media (max-width: 600px) { .container { padding: 20px; } }
+    </style>
+</head>
+<body>
+<div class="container">
 
-    <!-- SEO On-Page: Title Tag (único, <= 60 caracteres, com palavra-chave) -->
+    <h1>📘 Guia Completo: Landing Page "Mobilidade Urbana"</h1>
+    <p><strong>Objetivo:</strong> Criar uma landing page mínima com vídeo do Canva, formulário Google Forms, CTA para PDF, banner LGPD e SEO on-page, publicada no GitHub Pages.</p>
+
+    <h2>📁 Estrutura do Projeto</h2>
+    <p>Organize os arquivos na seguinte estrutura de pastas antes de publicar:</p>
+<pre>
+projeto-mobilidade/
+├── index.html                   ← landing page principal
+├── politica-de-privacidade.html ← página LGPD
+├── pdf/
+│   └── guia-mobilidade.pdf      ← PDF de exemplo
+└── README.md                    ← documentação + link público
+</pre>
+    <div class="box"><strong>Dica:</strong> Todos os caminhos no HTML devem ser <strong>relativos</strong> (ex: <code>pdf/guia-mobilidade.pdf</code>), nunca absolutos. Isso garante que funcione em qualquer subdiretório do GitHub Pages, independente do nome do repositório.</div>
+
+    <h2>🎬 Passo 1: Criar Conta Gratuita no Canva</h2>
+    <div class="step"><span class="step-number">1</span><strong>Acesse</strong> <a href="https://www.canva.com" target="_blank" rel="noopener">canva.com</a> e clique em <strong>"Cadastre-se gratuitamente"</strong>.</div>
+    <div class="step"><span class="step-number">2</span><strong>Escolha</strong> a opção de conta gratuita (Canva Free). Não é necessário cartão de crédito.</div>
+    <div class="step"><span class="step-number">3</span><strong>Crie um design</strong> do tipo <strong>"Vídeo"</strong> (ou "Apresentação"). Recomendamos a proporção <strong>16:9 (1920x1080)</strong>.</div>
+
+    <h2>🎥 Passo 2: Criar o Vídeo com Voz IA e Áudio</h2>
+    <div class="step"><span class="step-number">1</span><strong>Adicione cenas</strong> usando elementos gratuitos do Canva (ícones, ilustrações, formas).</div>
+    <div class="step"><span class="step-number">2</span><strong>Voz IA:</strong> No editor, clique em <strong>"Apps"</strong> ou <strong>"Texto" → "Voz"</strong> e escolha uma voz em português. Digite o roteiro e o Canva gera o áudio automaticamente.</div>
+    <div class="step"><span class="step-number">3</span><strong>Áudio de fundo:</strong> Use a aba <strong>"Áudio"</strong> e filtre por <strong>"Gratuito"</strong>. Adicione música instrumental suave.</div>
+    <div class="step"><span class="step-number">4</span><strong>Ajuste o volume:</strong> Selecione a faixa e use o controle deslizante para equilibrar voz e música.</div>
+    <div class="box box-warn"><strong>⚠️ Atenção:</strong> Elementos marcados com <strong>coroa (Pro)</strong> não podem ser exportados sem marca d'água na conta gratuita. Use apenas elementos com a etiqueta <strong>"Gratuito"</strong>.</div>
+
+    <h2>🔗 Passo 3: Obter o Link de Incorporação (Iframe) do Canva</h2>
+    <div class="step"><span class="step-number">1</span><strong>Clique em "Compartilhar"</strong> no canto superior direito do editor.</div>
+    <div class="step"><span class="step-number">2</span><strong>Selecione "Ver tudo"</strong> e depois <strong>"Incorporar"</strong>.</div>
+    <div class="step"><span class="step-number">3</span><strong>Confirme</strong> que o design se tornará público. Clique em <strong>"Incorporar"</strong>.</div>
+    <div class="step"><span class="step-number">4</span><strong>Copie o código HTML</strong> (iframe). O <code>src</code> deve terminar com <code>/watch?embed</code>.</div>
+    <div class="box box-warn"><strong>🚫 Limitação importante:</strong> O link comum de compartilhamento (ex: <code>https://canva.link/...</code>) <strong>não funciona em iframe</strong> — o Canva bloqueia com erro 403. É obrigatório usar o código gerado em <strong>"Incorporar"</strong>.</div>
+
+    <h2>📝 Passo 4: Criar o Google Forms e Obter o Iframe</h2>
+    <div class="step"><span class="step-number">1</span><strong>Acesse</strong> <a href="https://forms.google.com" target="_blank" rel="noopener">forms.google.com</a> e crie um formulário com a pergunta: <strong>"Gostou do vídeo?"</strong> → Múltipla escolha → <strong>Sim / Não</strong>.</div>
+    <div class="step"><span class="step-number">2</span><strong>Clique em "Enviar"</strong> → ícone <strong>&lt;&gt;</strong> (Incorporar).</div>
+    <div class="step"><span class="step-number">3</span><strong>Copie o código iframe</strong> gerado. O <code>src</code> conterá <code>?embedded=true</code>.</div>
+    <div class="box"><strong>Dica de responsividade:</strong> Remova os atributos <code>width</code> e <code>height</code> fixos do iframe e controle o tamanho via CSS.</div>
+
+    <h2>📄 Passo 5: Criar o PDF de Exemplo</h2>
+    <div class="step"><span class="step-number">1</span><strong>Crie um documento</strong> no Word, Google Docs ou Canva com o conteúdo sobre mobilidade urbana (2 páginas são suficientes) — ou baixe o PDF de modelo abaixo.</div>
+    <div class="step"><span class="step-number">2</span><strong>Exporte como PDF</strong> e salve com o nome <code>guia-mobilidade.pdf</code>.</div>
+    <div class="step"><span class="step-number">3</span><strong>Coloque o arquivo</strong> dentro da pasta <code>pdf/</code> do projeto.</div>
+    <div class="box"><strong>Conteúdo sugerido:</strong> O que é mobilidade urbana, por que importa, o que o cidadão pode fazer, links úteis.</div>
+
+    <h2>🧩 Passo 6: Montar o Front-End (HTML + CSS)</h2>
+    <p>Os arquivos completos estão disponíveis na seção <strong>"Arquivos do Projeto"</strong> abaixo para copiar ou baixar. Os pontos críticos são:</p>
+    <table>
+        <tr><th>Elemento</th><th>O que verificar</th></tr>
+        <tr><td>Vídeo Canva</td><td><code>&lt;iframe src=".../watch?embed" ...&gt;</code> dentro de um wrapper com <code>padding-top: 56.25%</code> (16:9).</td></tr>
+        <tr><td>Formulário</td><td><code>&lt;iframe src=".../viewform?embedded=true" ...&gt;</code> com CSS responsivo.</td></tr>
+        <tr><td>CTA PDF</td><td><code>&lt;a href="pdf/guia-mobilidade.pdf" target="_blank" rel="noopener"&gt;</code> para abrir em nova aba.</td></tr>
+        <tr><td>Banner LGPD</td><td>Modal com botões <strong>Aceitar</strong> e <strong>Rejeitar</strong> (ambos funcionais).</td></tr>
+        <tr><td>Link Privacidade</td><td>Rodapé com link para <code>politica-de-privacidade.html</code>.</td></tr>
+    </table>
+
+    <h2>🔍 Passo 7: SEO On-Page</h2>
+    <p>O template inclui as seguintes tags essenciais:</p>
+    <ul>
+        <li><code>&lt;title&gt;</code> — Único, com palavra-chave, ≤ 60 caracteres.</li>
+        <li><code>&lt;meta name="description"&gt;</code> — Atraente, com CTA, ~150-160 caracteres.</li>
+        <li><code>&lt;link rel="canonical"&gt;</code> — Evita conteúdo duplicado.</li>
+        <li><code>&lt;h1&gt;</code> — Único na página, com a palavra-chave principal.</li>
+        <li><code>title</code> nos iframes — Acessibilidade e SEO.</li>
+    </ul>
+    <h3>🧪 Testar no PageSpeed Insights</h3>
+    <div class="step"><span class="step-number">1</span><strong>Acesse</strong> <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">pagespeed.web.dev</a>.</div>
+    <div class="step"><span class="step-number">2</span><strong>Cole a URL</strong> do seu site publicado no GitHub Pages.</div>
+    <div class="step"><span class="step-number">3</span><strong>Clique em "Analisar"</strong>.</div>
+    <div class="step"><span class="step-number">4</span><strong>Alterne entre as abas</strong> <strong>Celular</strong> e <strong>Computador</strong>. Priorize a análise mobile.</div>
+    <div class="box"><strong>O que observar:</strong> Core Web Vitals (LCP, CLS, INP). Iframes de terceiros (Canva, Google Forms) podem impactar a pontuação — isso é esperado em projetos didáticos.</div>
+
+    <h2>🚀 Passo 8: Publicar no GitHub Pages</h2>
+    <div class="step"><span class="step-number">1</span><strong>Crie uma conta</strong> em <a href="https://github.com" target="_blank" rel="noopener">github.com</a> (gratuita).</div>
+    <div class="step"><span class="step-number">2</span><strong>Crie um novo repositório</strong> (público) chamado <code>projeto-mobilidade</code>.</div>
+    <div class="step"><span class="step-number">3</span><strong>Faça upload</strong> de todos os arquivos do projeto (<code>index.html</code>, <code>politica-de-privacidade.html</code>, <code>README.md</code> e a pasta <code>pdf/guia-mobilidade.pdf</code>).</div>
+    <div class="step"><span class="step-number">4</span><strong>Vá em "Settings" → "Pages"</strong>.</div>
+    <div class="step"><span class="step-number">5</span><strong>Em "Source"</strong>, selecione <strong>"Deploy from a branch"</strong>.</div>
+    <div class="step"><span class="step-number">6</span><strong>Escolha a branch</strong> <code>main</code> e a pasta <code>/ (root)</code>. Clique em <strong>Save</strong>.</div>
+    <div class="step"><span class="step-number">7</span><strong>Aguarde alguns minutos</strong>. Sua URL será: <code>https://seu-usuario.github.io/projeto-mobilidade/</code>.</div>
+    <div class="box box-success"><strong>✅ Pronto!</strong> O site está público. Teste o vídeo, o formulário, o PDF e o banner LGPD na URL publicada.</div>
+
+    <h2>🗑️ Como Excluir / Despublicar o Link do Canva</h2>
+    <ol>
+        <li>Abra o design no Canva.</li>
+        <li>Clique em <strong>"Compartilhar"</strong> → <strong>"Incorporar"</strong>.</li>
+        <li>Clique em <strong>"Remover link de incorporação"</strong> (Delete embed link).</li>
+        <li><strong>Importante:</strong> Remova também o código iframe do seu HTML no GitHub Pages. Caso contrário, aparecerá um espaço quebrado ou erro.</li>
+    </ol>
+    <div class="box"><strong>Alternativa:</strong> Se quiser apenas ocultar o vídeo temporariamente, remova o iframe do HTML e publique novamente.</div>
+
+    <h2>❓ Dúvidas Frequentes (Canva)</h2>
+    <h3>1. Depois de publicado, posso deixar este projeto livre no Canva?</h3>
+    <p><strong>Sim.</strong> Ao usar a função <strong>"Incorporar"</strong>, o Canva torna o design <strong>público por padrão</strong>. Qualquer pessoa com o link poderá visualizar o vídeo. Se você usou apenas elementos gratuitos, não há problema. O Canva não cobra por isso.</p>
+    <h3>2. O Canva vai me cobrar algo?</h3>
+    <p><strong>Não, desde que você use apenas elementos gratuitos.</strong> A conta Canva Free é gratuita. A cobrança só ocorre se você comprar um elemento Pro individual, assinar o Canva Pro, ou usar um elemento Pro sem comprar (nesse caso, sai com marca d'água, mas sem cobrança automática).</p>
+    <div class="box box-success"><strong>✅ Resumo:</strong> Para este projeto didático, usando apenas elementos gratuitos, <strong>não há qualquer cobrança</strong>.</div>
+
+    <!-- ============================================================ -->
+    <h2>📦 Arquivos do Projeto (PDF + Códigos Separados)</h2>
+    <!-- ============================================================ -->
+    <p>Baixe o <strong>PDF</strong> diretamente do repositório e copie ou baixe cada arquivo de código abaixo já indentado e com o nome exato:</p>
+
+    <div class="box box-success">
+        <h3 style="margin-top:0;">📄 Arquivo PDF do Repositório</h3>
+        <p>Clique no botão abaixo para baixar o arquivo salvo na pasta <code>pdf/</code> do repositório:</p>
+        <a href="pdf/guia-mobilidade.pdf" download="guia-mobilidade.pdf" class="btn-server">📄 Baixar guia-mobilidade.pdf</a>
+    </div>
+
+    <div class="step">
+        <h3 style="margin-top:0;">📄 index.html</h3>
+        <div class="code-actions">
+            <button type="button" onclick="copiar('index.html', this)" class="btn-copy">📋 Copiar código</button>
+            <button type="button" onclick="baixarArquivo('index.html')" class="btn-download-sm">⬇️ Baixar index.html</button>
+        </div>
+        <pre id="code-index" class="code-block"></pre>
+    </div>
+
+    <div class="step">
+        <h3 style="margin-top:0;">📄 politica-de-privacidade.html</h3>
+        <div class="code-actions">
+            <button type="button" onclick="copiar('politica-de-privacidade.html', this)" class="btn-copy">📋 Copiar código</button>
+            <button type="button" onclick="baixarArquivo('politica-de-privacidade.html')" class="btn-download-sm">⬇️ Baixar politica-de-privacidade.html</button>
+        </div>
+        <pre id="code-privacidade" class="code-block"></pre>
+    </div>
+
+    <div class="step">
+        <h3 style="margin-top:0;">📄 README.md</h3>
+        <div class="code-actions">
+            <button type="button" onclick="copiar('README.md', this)" class="btn-copy">📋 Copiar código</button>
+            <button type="button" onclick="baixarArquivo('README.md')" class="btn-download-sm">⬇️ Baixar README.md</button>
+        </div>
+        <pre id="code-readme" class="code-block"></pre>
+    </div>
+
+    <h2>📤 Entrega do Projeto</h2>
+    <div class="box box-success">
+        <h3 style="margin-top:0;">✅ O que você deve entregar</h3>
+        <ol>
+            <li><strong>Link do repositório</strong> no GitHub (público) — envie no relatório.</li>
+            <li><strong>Link público do projeto</strong> (GitHub Pages) — deve estar no <code>README.md</code> do repositório.</li>
+        </ol>
+        <p style="margin-bottom:0;">
+            <a href="https://forms.gle/zbUB57A4FteUDsKSA" target="_blank" rel="noopener" class="cta-report">📋 Enviar Relatório do Projeto</a>
+        </p>
+    </div>
+    <div class="step"><span class="step-number">1</span><strong>No relatório</strong>, cole o link do seu repositório GitHub (ex: <code>https://github.com/seu-usuario/projeto-mobilidade</code>).</div>
+    <div class="step"><span class="step-number">2</span><strong>No <code>README.md</code></strong> do repositório, adicione o link público do projeto (ex: <code>https://seu-usuario.github.io/projeto-mobilidade/</code>).</div>
+    <div class="step"><span class="step-number">3</span><strong>Confirme</strong> que o repositório está público e que o GitHub Pages está ativo antes de enviar.</div>
+
+    <div class="footer-note"><p>Guia gerado para fins didáticos · Projeto Mobilidade Urbana · 2026</p></div>
+
+</div>
+
+<script>
+(function () {
+    'use strict';
+
+    var ARQUIVOS = {
+        'index.html': `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mobilidade Urbana: Vídeo, Pesquisa e Guia PDF</title>
-
-    <!-- SEO On-Page: Meta Description (atraente, com CTA, ~150-160 caracteres) -->
-    <meta name="description" content="Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe gratuitamente o guia em PDF. Sua opinião transforma o trânsito.">
-
-    <link rel="canonical" href="https://www.seusite.com.br/mobilidade">
-
+    <meta name="description" content="Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF.">
+    <!-- Atualize com a URL pública do seu GitHub Pages -->
+    <link rel="canonical" href="https://seu-usuario.github.io/projeto-mobilidade/">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: system-ui, -apple-system, sans-serif;
             line-height: 1.6;
             color: #333;
-            background-color: #f9f9f9;
+            background: #f9f9f9;
             padding: 20px;
         }
         .container {
@@ -27,29 +252,22 @@
             background: #fff;
             padding: 30px;
             border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
         }
-
-        /* SEO On-Page: H1 único com palavra-chave principal */
         h1 {
             font-size: 1.8rem;
-            color: #1a1a1a;
             margin-bottom: 15px;
             text-align: center;
         }
-
-        /* ===== VÍDEO DO CANVA (código de embed oficial) ===== */
-        /* O wrapper já vem com aspect-ratio 16:9 (padding-top: 56.25%) */
         .canva-embed-wrapper {
             position: relative;
             width: 100%;
             height: 0;
-            padding-top: 56.25%; /* 1920x1080 = 16:9 */
-            box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16);
+            padding-top: 56.25%;
+            box-shadow: 0 2px 8px 0 rgba(63, 69, 81, 0.16);
             margin: 1.6em 0 0.9em;
             overflow: hidden;
             border-radius: 8px;
-            will-change: transform;
         }
         .canva-embed-wrapper iframe {
             position: absolute;
@@ -58,11 +276,7 @@
             top: 0;
             left: 0;
             border: none;
-            padding: 0;
-            margin: 0;
         }
-
-        /* Formulário Minimalista */
         .form-section {
             margin-bottom: 25px;
             padding: 20px;
@@ -71,7 +285,7 @@
             border-left: 4px solid #0066cc;
         }
         .form-section p {
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             font-weight: 600;
         }
         .form-iframe-wrapper {
@@ -91,26 +305,26 @@
             border: 0;
         }
         @media (max-width: 480px) {
-            .form-iframe-wrapper { aspect-ratio: auto; height: 520px; }
+            .form-iframe-wrapper {
+                aspect-ratio: auto;
+                height: 520px;
+            }
         }
-
-        /* CTA (Call to Action) - Botão de Download */
         .cta-button {
             display: inline-block;
             width: 100%;
             padding: 15px 25px;
-            background-color: #0066cc;
-            color: #ffffff;
+            background: #0066cc;
+            color: #fff;
             text-decoration: none;
             font-weight: bold;
             text-align: center;
             border-radius: 5px;
-            transition: background 0.3s;
             font-size: 1.1rem;
         }
-        .cta-button:hover { background-color: #004999; }
-
-        /* LGPD: Modal de Cookies */
+        .cta-button:hover {
+            background: #0052a3;
+        }
         .cookie-modal {
             position: fixed;
             bottom: 20px;
@@ -121,15 +335,17 @@
             background: #fff;
             padding: 20px;
             border-radius: 8px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
             z-index: 1000;
             display: flex;
             flex-direction: column;
             gap: 15px;
             border: 1px solid #ddd;
         }
-        .cookie-modal p { font-size: 0.9rem; color: #555; }
-        .cookie-buttons { display: flex; gap: 10px; }
+        .cookie-buttons {
+            display: flex;
+            gap: 10px;
+        }
         .cookie-btn {
             flex: 1;
             padding: 10px;
@@ -138,37 +354,39 @@
             cursor: pointer;
             font-weight: bold;
         }
-        .btn-accept { background: #0066cc; color: #fff; }
-        .btn-reject { background: #e0e0e0; color: #333; }
-        .hidden { display: none; }
-
-        /* Rodapé com link de privacidade */
+        .btn-accept {
+            background: #0066cc;
+            color: #fff;
+        }
+        .btn-reject {
+            background: #e0e0e0;
+            color: #333;
+        }
+        .hidden {
+            display: none;
+        }
         .footer {
             margin-top: 30px;
             text-align: center;
             font-size: 0.85rem;
             color: #666;
         }
-        .footer a { color: #0066cc; text-decoration: none; }
-        .footer a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
-
     <div class="container">
         <h1>Mobilidade Urbana: O Futuro das Cidades</h1>
 
-        <!-- VÍDEO DO CANVA (código de embed oficial) -->
         <div class="canva-embed-wrapper">
-            <iframe loading="lazy"
+            <iframe
+                loading="lazy"
                 src="https://www.canva.com/design/DAHcfJaXY20/KzsaXng-RcX0e89_bQb76Q/watch?embed"
                 allowfullscreen="allowfullscreen"
                 allow="fullscreen"
-                title="Vídeo: Mobilidade Urbana (Canva)">
+                title="Vídeo: Mobilidade Urbana">
             </iframe>
         </div>
 
-        <!-- FORMULÁRIO MÍNIMO: Google Forms -->
         <div class="form-section">
             <p>Gostou do vídeo?</p>
             <div class="form-iframe-wrapper">
@@ -177,34 +395,31 @@
                     frameborder="0"
                     marginheight="0"
                     marginwidth="0"
-                    title="Pesquisa: Gostou do vídeo sobre mobilidade?">
-                    Carregando…
+                    title="Pesquisa sobre o vídeo">
+                    Carregando...
                 </iframe>
             </div>
         </div>
 
-        <!-- CTA: Download do PDF -->
         <a href="pdf/guia-mobilidade.pdf" class="cta-button" target="_blank" rel="noopener">
-            📥 Baixar Guia de Mobilidade (PDF)
+            Abrir Guia de Mobilidade (PDF)
         </a>
 
-        <!-- Rodapé -->
         <div class="footer">
-            <p>© 2026 Projeto Mobilidade Urbana · <a href="politica-de-privacidade.html">Política de Privacidade</a> · <a href="#" onclick="abrirCookies(); return false;">Gerenciar Cookies</a></p>
+            <p>
+                &copy; 2026 Projeto Mobilidade Urbana &middot;
+                <a href="politica-de-privacidade.html">Política de Privacidade</a>
+            </p>
         </div>
     </div>
 
-    <!-- LGPD: Banner/Modal de Cookies -->
     <div id="cookieModal" class="cookie-modal">
         <p>
-            <strong>Respeitamos sua privacidade.</strong>
-            Utilizamos cookies apenas para melhorar sua experiência e analisar o tráfego.
-            Nenhum dado sensível é coletado. Saiba mais na nossa
-            <a href="politica-de-privacidade.html" target="_blank">Política de Privacidade</a>.
+            <strong>Respeitamos sua privacidade.</strong> Utilizamos cookies apenas para melhorar sua experiência. Nenhum dado sensível é coletado.
         </p>
         <div class="cookie-buttons">
-            <button class="cookie-btn btn-reject" onclick="fecharModal()">Rejeitar</button>
-            <button class="cookie-btn btn-accept" onclick="fecharModal()">Aceitar</button>
+            <button type="button" class="cookie-btn btn-reject" onclick="fecharModal()">Rejeitar</button>
+            <button type="button" class="cookie-btn btn-accept" onclick="fecharModal()">Aceitar</button>
         </div>
     </div>
 
@@ -212,10 +427,183 @@
         function fecharModal() {
             document.getElementById('cookieModal').classList.add('hidden');
         }
-        function abrirCookies() {
-            document.getElementById('cookieModal').classList.remove('hidden');
+    <\/script>
+</body>
+</html>
+`,
+
+        'politica-de-privacidade.html': `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Mobilidade Urbana</title>
+    <meta name="robots" content="noindex">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f9f9f9;
+            padding: 20px;
         }
-    </script>
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        h1 { font-size: 1.8rem; margin-bottom: 20px; }
+        h2 { font-size: 1.25rem; margin-top: 25px; margin-bottom: 10px; color: #0066cc; }
+        p, li { margin-bottom: 10px; }
+        ul { padding-left: 20px; }
+        a { color: #0066cc; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidade</h1>
+        <p>Última atualização: 1 de dezembro de 2026</p>
+        <p>
+            Esta Política descreve como o projeto <strong>Mobilidade Urbana</strong> trata as informações dos visitantes,
+            em conformidade com a <strong>LGPD (Lei nº 13.709/2018)</strong>.
+        </p>
+
+        <h2>1. Dados coletados</h2>
+        <ul>
+            <li>Resposta ao formulário "Gostou do vídeo?" (Sim/Não), via Google Forms.</li>
+            <li>Cookies analíticos opcionais, apenas se você aceitar no banner.</li>
+        </ul>
+        <p><strong>Não coletamos</strong> dados sensíveis.</p>
+
+        <h2>2. Base legal</h2>
+        <ul>
+            <li>Consentimento (art. 7º, I) para cookies e formulário.</li>
+            <li>Legítimo interesse (art. 7º, IX) para segurança.</li>
+        </ul>
+
+        <h2>3. Compartilhamento</h2>
+        <p>Serviços de terceiros: Canva (vídeo) e Google Forms (formulário).</p>
+
+        <h2>4. Seus direitos (art. 18)</h2>
+        <p>Acesso, correção, eliminação e revogação do consentimento. Contato: privacidade@exemplo.com.</p>
+
+        <h2>5. Cookies</h2>
+        <p>Essenciais (sempre ativos) e analíticos (opcionais).</p>
+
+        <h2>6. Segurança</h2>
+        <p>HTTPS e controle de acesso. Risco mínimo aos titulares.</p>
+
+        <h2>7. Contato do DPO</h2>
+        <p>Cristiano Almeida - privacidade@exemplo.com</p>
+
+        <p style="margin-top: 25px;">
+            <a href="index.html">&larr; Voltar para a página inicial</a>
+        </p>
+    </div>
+</body>
+</html>
+`,
+
+        'README.md': `# Projeto Mobilidade Urbana
+
+Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
+
+## Link público do projeto
+https://seu-usuario.github.io/projeto-mobilidade/
+
+## Estrutura
+- index.html
+- politica-de-privacidade.html
+- pdf/guia-mobilidade.pdf
+
+## Tecnologias
+HTML5, CSS3, Google Forms, Canva (embed), GitHub Pages.
+
+## Entrega
+Envie o link deste repositório no relatório: https://forms.gle/zbUB57A4FteUDsKSA
+`
+    };
+
+    document.addEventListener('DOMContentLoaded', function () {
+        var mapa = {
+            'code-index': 'index.html',
+            'code-privacidade': 'politica-de-privacidade.html',
+            'code-readme': 'README.md'
+        };
+        Object.keys(mapa).forEach(function (idElemento) {
+            var el = document.getElementById(idElemento);
+            if (el) el.textContent = ARQUIVOS[mapa[idElemento]];
+        });
+    });
+
+    function feedbackBotao(btn) {
+        if (!btn) return;
+        var original = btn.textContent;
+        btn.textContent = '✅ Copiado!';
+        btn.classList.add('copiado');
+        setTimeout(function () {
+            btn.textContent = original;
+            btn.classList.remove('copiado');
+        }, 2000);
+    }
+
+    function copiarFallback(texto, btn) {
+        var ta = document.createElement('textarea');
+        ta.value = texto;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, texto.length);
+        try {
+            var ok = document.execCommand('copy');
+            if (ok) feedbackBotao(btn);
+            else alert('Não foi possível copiar automaticamente. Selecione o código manualmente.');
+        } catch (e) {
+            alert('Não foi possível copiar automaticamente. Selecione o código manualmente.');
+        }
+        document.body.removeChild(ta);
+    }
+
+    window.copiar = function (nomeArquivo, btn) {
+        var texto = ARQUIVOS[nomeArquivo];
+        if (!texto) return;
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(texto).then(function () {
+                feedbackBotao(btn);
+            }).catch(function () {
+                copiarFallback(texto, btn);
+            });
+        } else {
+            copiarFallback(texto, btn);
+        }
+    };
+
+    window.baixarArquivo = function (nomeArquivo) {
+        var texto = ARQUIVOS[nomeArquivo];
+        if (!texto) return;
+        var tipo = nomeArquivo.endsWith('.html')
+            ? 'text/html;charset=utf-8'
+            : 'text/markdown;charset=utf-8';
+        var blob = new Blob([texto], { type: tipo });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = nomeArquivo;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () {
+            URL.revokeObjectURL(url);
+        }, 1000);
+    };
+})();
+</script>
 
 </body>
 </html>
